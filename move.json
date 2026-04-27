@@ -1,0 +1,59 @@
+[{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Dune: Part Two",
+      "director": "Denis Villeneuve",
+      "year": 2024,
+      "genre": ["Sci-Fi", "Adventure", "Drama"],
+      "rating": 8.8,
+      "review": "A breathtaking cinematic achievement with stunning visuals and deep storytelling.",
+      "createdAt": "2025-04-20T10:15:00.000Z",
+      "updatedAt": "2025-04-20T10:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Oppenheimer",
+      "director": "Christopher Nolan",
+      "year": 2023,
+      "genre": ["Biography", "Drama", "History"],
+      "rating": 8.3,
+      "review": "Nolan delivers another masterpiece. Cillian Murphy's performance is outstanding.",
+      "createdAt": "2025-04-21T14:30:00.000Z",
+      "updatedAt": "2025-04-21T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "The Batman",
+      "director": "Matt Reeves",
+      "year": 2022,
+      "genre": ["Action", "Crime", "Drama"],
+      "rating": 7.8,
+      "review": "Dark, gritty, and atmospheric. Robert Pattinson is an excellent Batman.",
+      "createdAt": "2025-04-22T09:45:00.000Z",
+      "updatedAt": "2025-04-22T09:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Everything Everywhere All at Once",
+      "director": "Daniel Kwan & Daniel Scheinert",
+      "year": 2022,
+      "genre": ["Action", "Adventure", "Comedy"],
+      "rating": 7.9,
+      "review": "Wild, emotional, and incredibly creative. Michelle Yeoh is phenomenal.",
+      "createdAt": "2025-04-23T16:20:00.000Z",
+      "updatedAt": "2025-04-23T16:20:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Spider-Man: Across the Spider-Verse",
+      "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+      "year": 2023,
+      "genre": ["Animation", "Action", "Adventure"],
+      "rating": 8.7,
+      "review": "One of the best animated films ever made. The animation style is revolutionary.",
+      "createdAt": "2025-04-24T11:10:00.000Z",
+      "updatedAt": "2025-04-24T11:10:00.000Z"
+    }
+  ]
+}]
